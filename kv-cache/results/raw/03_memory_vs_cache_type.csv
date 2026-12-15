@@ -1,0 +1,4 @@
+context,cache type,weights on GPU (MiB),KV cache (MiB),compute buffer (MiB),calculated KV (MiB),vs f16
+4096,f16,241.35,512.0,173.01,512.0,1.0
+4096,q8_0,241.35,272.0,173.01,272.0,0.53125
+4096,q4_0,241.35,144.0,173.01,144.0,0.28125

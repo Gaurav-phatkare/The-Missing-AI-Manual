@@ -1,0 +1,4 @@
+design,KiB per token,GiB at 32K tokens
+MHA (32 KV heads),512.0,16.0
+"GQA (8 KV heads, as built)",128.0,4.0
+MQA (1 KV head),16.0,0.5

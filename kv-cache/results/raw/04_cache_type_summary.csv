@@ -1,0 +1,4 @@
+cache type,KV cache (MiB),correct (of 40),generation (tokens/s),answers changed vs f16
+f16,512,22,39.74495630245474,0
+q8_0,272,21,37.162646565674,4
+q4_0,144,22,38.08415699069188,13

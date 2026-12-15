@@ -1,0 +1,4 @@
+turn 2,tokens processed,tokens reused,time to first token (s)
+reuse on,18,3366,0.133797
+reuse off,3384,0,4.5469170000000005
+"reuse on, start of prompt changed",3382,11,4.525837
