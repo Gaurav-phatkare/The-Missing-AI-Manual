@@ -1,0 +1,9 @@
+# Large / machine-specific: fetched by scripts/setup.ps1
+bin/
+models/
+*.gguf
+*.zip
+.venv/
+logs/
+__pycache__/
+.ipynb_checkpoints/

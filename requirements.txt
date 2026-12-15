@@ -1,0 +1,6 @@
+jupyterlab
+ipykernel
+numpy
+pandas
+matplotlib
+gguf
