@@ -1,0 +1,21 @@
+n_prompt,n_gen,n_depth,n_ubatch,no_op_offload,avg_ns,avg_ts,stddev_ts,experts
+512,0,0,1,0,11238791300,45.619753,2.106405,default: big batches copy experts to GPU
+512,0,0,2,0,8473097700,60.43247,0.733685,default: big batches copy experts to GPU
+512,0,0,4,0,5880904900,87.118042,2.695586,default: big batches copy experts to GPU
+512,0,0,8,0,6723408866,76.167343,1.337333,default: big batches copy experts to GPU
+512,0,0,16,0,4675877800,109.500938,0.676906,default: big batches copy experts to GPU
+512,0,0,32,0,5490359700,93.306968,2.735856,default: big batches copy experts to GPU
+512,0,0,64,0,3119957033,164.121672,2.037585,default: big batches copy experts to GPU
+512,0,0,128,0,1799932433,285.689119,23.521712,default: big batches copy experts to GPU
+512,0,0,256,0,1010118833,507.150503,14.626363,default: big batches copy experts to GPU
+512,0,0,512,0,619859433,826.192207,15.683522,default: big batches copy experts to GPU
+512,0,0,1,1,11077227466,46.301177,2.384808,experts always computed on CPU (-nopo 1)
+512,0,0,2,1,8463898233,60.579198,2.848137,experts always computed on CPU (-nopo 1)
+512,0,0,4,1,6097338533,83.990583,1.576152,experts always computed on CPU (-nopo 1)
+512,0,0,8,1,6455218166,79.316031,0.205293,experts always computed on CPU (-nopo 1)
+512,0,0,16,1,5506924400,92.974729,0.349058,experts always computed on CPU (-nopo 1)
+512,0,0,32,1,4297395100,119.145936,0.846367,experts always computed on CPU (-nopo 1)
+512,0,0,64,1,3588093566,142.696789,0.750992,experts always computed on CPU (-nopo 1)
+512,0,0,128,1,3021782833,169.477421,3.234178,experts always computed on CPU (-nopo 1)
+512,0,0,256,1,2331067733,221.334804,24.451754,experts always computed on CPU (-nopo 1)
+512,0,0,512,1,2525579933,202.822718,5.456804,experts always computed on CPU (-nopo 1)
