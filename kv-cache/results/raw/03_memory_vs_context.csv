@@ -1,6 +1,6 @@
-context,cache type,weights on GPU (MiB),KV cache (MiB),compute buffer (MiB),calculated KV (MiB),match
-512,f16,241.35,64.0,169.51,64.0,True
-1024,f16,241.35,128.0,170.01,128.0,True
-2048,f16,241.35,256.0,171.01,256.0,True
-3072,f16,241.35,384.0,172.01,384.0,True
-4096,f16,241.35,512.0,173.01,512.0,True
+context,cache type,slots,weights on GPU (MiB),KV cache (MiB),compute buffer (MiB),calculated KV (MiB),match
+512,f16,1,241.35,64.0,169.51,64.0,True
+1024,f16,1,241.35,128.0,170.01,128.0,True
+2048,f16,1,241.35,256.0,171.01,256.0,True
+3072,f16,1,241.35,384.0,172.01,384.0,True
+4096,f16,1,241.35,512.0,173.01,512.0,True
