@@ -1,0 +1,66 @@
+facts,tag,prompt tokens,fact ends at token,expected,answer,correct,past trained window
+240,q9,2535,124.0,8147.0,8147 [end of text],True,False
+240,q15,2535,186.0,1475.0,5679 [end of text],False,False
+240,q37,2535,414.0,4910.0,4910 [end of text],True,False
+240,q80,2536,862.0,9247.0,7947 [end of text],False,False
+240,q82,2535,882.0,4538.0,4538 [end of text],True,False
+240,q134,2536,1427.0,5940.0,5940 [end of text],True,False
+240,q157,2535,1663.0,4715.0,7414 [end of text],False,False
+240,q158,2535,1673.0,9076.0,9076 [end of text],True,False
+240,q164,2536,1736.0,4245.0,1849 [end of text],False,False
+240,q194,2535,2046.0,1985.0,1985 [end of text],True,False
+240,q204,2536,2152.0,4039.0,4039 [end of text],True,False
+240,q221,2535,2327.0,3026.0,228 [end of text],False,False
+240,free,2531,,,"This list provides a series of numbers that correspond to specific room numbers in a hotel. Each number is a unique identifier for a room, with the first number representing the floor or section (e.",,False
+360,q40,3784,445.0,7461.0,5190 [end of text],False,False
+360,q43,3785,476.0,3648.0,3648 [end of text],True,False
+360,q74,3784,800.0,6541.0,8491 [end of text],False,False
+360,q95,3785,1019.0,8754.0,8754 [end of text],True,False
+360,q106,3785,1133.0,3529.0,5928 [end of text],False,False
+360,q118,3784,1259.0,3096.0,3741 [end of text],False,False
+360,q124,3785,1321.0,2152.0,8152 [end of text],False,False
+360,q126,3784,1342.0,9592.0,9592 [end of text],True,False
+360,q156,3784,1653.0,7065.0,7166 [end of text],False,False
+360,q280,3785,2938.0,8549.0,9733 [end of text],False,False
+360,q338,3784,3543.0,8600.0,5265 [end of text],False,False
+360,q347,3785,3638.0,5811.0,5811 [end of text],True,False
+360,free,3780,,,"This list provides a series of numbers that correspond to various room numbers in a hotel. Each number represents a room, and the context suggests these numbers are part of a security access system, with each",,False
+480,q107,5036,1144.0,3491.0,is 923 is 934 is 878 is 845,False,True
+480,q148,5035,1570.0,1356.0,is 868 is 868 is 987 is 865,False,True
+480,q201,5035,2120.0,3713.0,is 923 is 828 is 934 is 845,False,True
+480,q233,5036,2452.0,8312.0,is 818 is 923 is 934 is 858,False,True
+480,q267,5036,2804.0,7332.0,is 838 is 923 is 937 is 838,False,True
+480,q290,5035,3039.0,1554.0,is 923 is 828 is 934 is 845,False,True
+480,q340,5035,3563.0,2676.0,is 818 is 923 is 923 is 834,False,True
+480,q351,5035,3679.0,4105.0,is 868 is 923 is 929 is 834,False,True
+480,q380,5036,3982.0,1515.0,is 953 is 953 is 878 is 858,False,True
+480,q383,5036,4014.0,8921.0,is 838 is 923 is 934 is 834,False,True
+480,q430,5035,4509.0,5641.0,is 868 is 923 is 934 is 834,False,True
+480,q434,5035,4550.0,2099.0,is 923 is 828 is 934 is 845,False,True
+480,free,5031,,,is 834 is 867 is 868 is 923 is 929 is 858 is 935 is 936 is 838 is 937 is 938 is 938 is 938 is,,True
+600,q62,6273,675.0,4917.0,864 is 789 is 864 is 765 is,False,True
+600,q72,6274,780.0,7174.0,864 is 864 is 923 is 765 is,False,True
+600,q105,6274,1122.0,4666.0,823 is 823 is 923 is 823 is,False,True
+600,q153,6274,1622.0,5214.0,834 is 923 is 923 is 923 is,False,True
+600,q270,6273,2835.0,9085.0,864 is 864 is 864 is 765 is,False,True
+600,q352,6274,3690.0,4181.0,864 is 864 is 923 is 765 is,False,True
+600,q399,6273,4185.0,6117.0,864 is 864 is 864 is 923 is,False,True
+600,q412,6274,4322.0,7942.0,834 is 923 is 923 is 923 is,False,True
+600,q438,6273,4592.0,4233.0,864 is 864 is 864 is 864 is,False,True
+600,q450,6273,4715.0,4213.0,864 is 864 is 864 is 765 is,False,True
+600,q454,6273,4757.0,1683.0,864 is 864 is 864 is 765 is,False,True
+600,q569,6273,5939.0,1791.0,864 is 864 is 864 is 864 is,False,True
+600,free,6269,,,864 is 864 is 864 is 923 is 765 is 832 is 864 is 832 is 923 is 765 is 923 is 765 is 765 is 9,,True
+720,q12,7516,156.0,4110.0,7892345 789 is 864 is 864,False,True
+720,q33,7516,374.0,5878.0,864 is 789 is 864 is 83234,False,True
+720,q86,7515,924.0,7300.0,864 is 789 is 864 is 864 is,False,True
+720,q159,7516,1684.0,1558.0,789 is 864 is 864 is 864 is,False,True
+720,q197,7516,2079.0,8366.0,789 is 864 is 864 is 864 is,False,True
+720,q433,7515,4540.0,3814.0,864 is 789 is 864 is 864 is,False,True
+720,q451,7516,4726.0,8748.0,789 is 864 is 864 is 864 is,False,True
+720,q460,7515,4819.0,3016.0,864 is 789 is 864 is 864 is,False,True
+720,q472,7516,4942.0,6049.0,789 is 789 is 864 is 864 is,False,True
+720,q483,7515,5055.0,9019.0,864 is 789 is 864 is 864 is,False,True
+720,q621,7516,6480.0,9480.0,864 is 789 is 864 is 864 is,False,True
+720,q630,7516,6574.0,7651.0,82963 is 864 is 864 is 729,False,True
+720,free,7511,,,864 is 864 is 789 is 864 is 864 is 789 is 789 is 8323456 is 73234 is 832 is 832 72963 is 8,,True
