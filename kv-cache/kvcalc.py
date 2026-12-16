@@ -62,6 +62,10 @@ MODELS = {
         "Llama-3.1-8B", layers=32, q_heads=32, kv_heads=8, head_dim=128,
         source="meta-llama/Llama-3.1-8B config.json (hidden 4096 / 32 heads = 128)",
     ),
+    "Phi-3.5-mini": Arch(
+        "Phi-3.5-mini", layers=32, q_heads=32, kv_heads=32, head_dim=96,
+        source="microsoft/Phi-3.5-mini-instruct config.json (hidden 3072 / 32 heads = 96, window 131072)",
+    ),
     "DeepSeek-V2-Lite": Arch(
         "DeepSeek-V2-Lite", layers=27, q_heads=16, kv_heads=16, head_dim=128,
         mla_latent_dim=512 + 64,

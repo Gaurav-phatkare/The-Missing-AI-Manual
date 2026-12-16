@@ -1,0 +1,3 @@
+model,design,KV heads,KiB per token,GiB at 128K tokens
+Phi-3.5-mini,MHA,32,384.0,48.0
+Llama-3.2-3B,GQA,8,112.0,14.0
