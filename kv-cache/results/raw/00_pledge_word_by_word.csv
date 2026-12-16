@@ -1,0 +1,39 @@
+after,real next,model's guess,match,p(real next)
+India,' is',' Bes',False,
+India is,' my',' a',False,
+India is my,' country',' country',True,0.46862992163912015
+India is my country,'.',"','",False,0.1566092541699663
+India is my country.,' All',' I',False,0.009398095195150677
+India is my country. All,' Indians',' my',False,0.1743920087875632
+a is my country. All Indians,' are',' are',True,0.46514678458038156
+ my country. All Indians are,' my',' my',True,0.9707117084285819
+ country. All Indians are my,' brothers',' brothers',True,0.60351644186671
+ All Indians are my brothers,' and',' and',True,0.9151217352841998
+ Indians are my brothers and,' sisters',' sisters',True,0.9965569973987628
+ are my brothers and sisters,'.','.',True,0.43557865074727525
+are my brothers and sisters.,' I',' I',True,0.31154087854086265
+e my brothers and sisters. I,' love',' love',True,0.28971986129654276
+brothers and sisters. I love,' my',' India',False,0.11037377769344725
+thers and sisters. I love my,' country',' country',True,0.6611950943043883
+d sisters. I love my country,"','",' and',False,0.08173767260243463
+" sisters. I love my country,",' and',' and',True,0.5778378915679907
+"ters. I love my country, and",' I',' I',True,0.8634155387946002
+"rs. I love my country, and I",' am',' am',True,0.24482087216940981
+" I love my country, and I am",' proud',' proud',True,0.8914582734692726
+"e my country, and I am proud",' of',' of',True,0.8093293343390583
+"y country, and I am proud of",' its',' it',False,0.19753245126839172
+"untry, and I am proud of its",' rich',' achievements',False,0.1358045067838762
+", and I am proud of its rich",' and',' cultural',False,0.1874196426513185
+d I am proud of its rich and,' varied',' diverse',False,0.05609118304642501
+proud of its rich and varied,' heritage',' culture',False,0.3855947853588169
+its rich and varied heritage,'.','.',True,0.5932752557484418
+ts rich and varied heritage.,' I',' I',True,0.3075897216022482
+ rich and varied heritage. I,' shall',' am',False,0.006455093432599359
+and varied heritage. I shall,' always',' strive',False,0.37146640831797734
+ied heritage. I shall always,' strive',' strive',True,0.8822807655988423
+itage. I shall always strive,' to',' to',True,0.9968057869792315
+ge. I shall always strive to,' be',' do',False,0.010239295457132688
+ I shall always strive to be,' worthy',' worthy',True,0.839810436101997
+l always strive to be worthy,' of',' of',True,0.9997157454609286
+lways strive to be worthy of,' it',' it',True,0.4110820507113973
+ys strive to be worthy of it,'.','.',True,0.4298160202665087
