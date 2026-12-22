@@ -1,0 +1,4 @@
+setup,prompt_tokens,processed,reused,before_first_token_ms,correct,requests
+Host cache off,6401.5,6393.5,8.0,798.070187497087,6,8
+Host cache on,6401.5,33.75,6367.75,368.54132500301955,6,8
+One user (GPU only),6402.0,34.0,6368.0,29.62445000113594,2,2

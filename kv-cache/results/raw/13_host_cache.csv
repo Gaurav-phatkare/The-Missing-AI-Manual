@@ -1,0 +1,28 @@
+setup,user,turn,prompt_tokens,processed,reused,prompt_ms,gen_ms,before_first_token_ms,correct,answer
+Host cache off,0,1,6324,6324,0,782.707,227.963,790.783799993096,True,The code for room 127 of building A is 7762.
+Host cache off,1,1,6324,6316,8,849.53,226.476,852.4835000096597,True,The code for room 147 of building B is 4316.
+Host cache off,2,1,6324,6316,8,852.98,231.15,855.9442000037758,False,The code for room 128 of building C is 8765.
+Host cache off,3,1,6324,6316,8,849.791,228.667,853.0039999926388,True,The code for room 305 of building D is 7047.
+Host cache off,0,2,6376,6368,8,808.556,225.809,812.0337999967244,True,The code for room 352 of building A is 8905.
+Host cache off,1,2,6376,6368,8,787.292,227.662,790.4516000028345,False,The code for room 265 of building B is 6478.
+Host cache off,2,2,6376,6368,8,774.554,227.31,779.8908999995888,False,The code for room 267 of building C is 5820.
+Host cache off,3,2,6375,6367,8,778.73,213.349,793.2774999913984,True,The code for room 15 of building D is 4689.
+Host cache off,0,3,6428,6420,8,784.284,229.694,804.1677999950657,True,The code for room 383 of building A is 6099.
+Host cache off,1,3,6428,6420,8,793.239,233.11,796.5017999969283,True,The code for room 217 of building B is 9331.
+Host cache off,2,3,6428,6420,8,784.886,232.489,788.6667000002358,True,The code for room 356 of building C is 1288.
+Host cache off,3,3,6425,6417,8,792.158,217.455,819.5713999939197,True,The code for room 30 of building D is 8777.
+Host cache on,0,1,6324,6324,0,792.018,230.489,812.2998999984134,True,The code for room 127 of building A is 7762.
+Host cache on,1,1,6324,6316,8,833.369,225.605,1031.763900012807,True,The code for room 147 of building B is 4316.
+Host cache on,2,1,6324,6316,8,844.31,226.693,1034.8018000118602,False,The code for room 128 of building C is 8765.
+Host cache on,3,1,6324,6316,8,846.031,228.371,1023.3862000069777,True,The code for room 305 of building D is 7047.
+Host cache on,0,2,6376,34,6342,21.92,228.126,364.24850000364336,True,The code for room 352 of building A is 8905.
+Host cache on,1,2,6376,34,6342,36.632,294.589,336.4814999923473,False,The code for room 265 of building B is 6478.
+Host cache on,2,2,6376,34,6342,37.224,304.141,370.0109000061089,False,The code for room 267 of building C is 5820.
+Host cache on,3,2,6375,33,6342,37.203,284.643,381.9130000110418,True,The code for room 15 of building D is 4689.
+Host cache on,0,3,6428,34,6394,39.306,309.04,389.5709999998007,True,The code for room 383 of building A is 6099.
+Host cache on,1,3,6428,34,6394,38.893,308.151,375.27460000019147,True,The code for room 217 of building B is 9331.
+Host cache on,2,3,6428,34,6394,37.613,299.014,356.3823000042131,True,The code for room 356 of building C is 1288.
+Host cache on,3,3,6425,33,6392,37.1,313.398,374.4488000068096,True,The code for room 30 of building D is 8777.
+One user (GPU only),0,1,6324,6324,0,786.244,228.854,807.8170000089369,True,The code for room 127 of building A is 7762.
+One user (GPU only),0,2,6376,34,6342,20.327,227.295,23.244100001333294,True,The code for room 352 of building A is 8905.
+One user (GPU only),0,3,6428,34,6394,21.041,233.238,36.00480000093859,True,The code for room 383 of building A is 6099.
