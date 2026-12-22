@@ -1,0 +1,13 @@
+chat,group,tokens,identical,first_different_token,stalled_at_token
+42,preempted,1020,False,14,454.0
+43,preempted,970,False,9,535.0
+44,preempted,800,False,38,405.0
+45,preempted,438,False,17,365.0
+46,preempted,583,False,9,364.0
+47,preempted,673,False,42,342.0
+0,control,964,False,33,
+1,control,494,False,6,
+2,control,876,False,34,
+3,control,1011,False,6,
+4,control,530,False,19,
+7,control,1088,False,26,
