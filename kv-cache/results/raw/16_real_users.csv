@@ -1,0 +1,5 @@
+cache,pool,users,finished,failed,tokens per user,mean_user_s,wall_s,gpu_used_mib,first_error
+f16,23552,5,5,0,3966,9.321758080003201,9.389994500001194,3543,
+f16,23552,6,0,6,0,0.0,10.396525999996811,3543,"{""error"":{""code"":500,""message"":""Context size has been exceeded."",""type"":""server_error""}}"
+q8_0,40960,10,10,0,3966,20.29238442999631,20.555394800001523,3525,
+q8_0,40960,11,0,11,0,0.0,10.506697999997414,3525,"{""error"":{""code"":500,""message"":""Context size has been exceeded."",""type"":""server_error""}}"
