@@ -1,0 +1,6 @@
+setup,fact_in_cache,correct,lines,accuracy
+Baseline,True,120,120,1.0
+Shift off,True,81,81,1.0
+"Shift, keep nothing",False,0,3,0.0
+"Shift, keep nothing",True,81,81,1.0
+"Shift, keep prompt",True,120,120,1.0
