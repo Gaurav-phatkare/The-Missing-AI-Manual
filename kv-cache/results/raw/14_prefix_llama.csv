@@ -1,0 +1,19 @@
+setup,round,slot,processed,reused,prompt_ms,wall_s
+Host cache off,1: one user,0,3195,0,390.658,0.5621202000038465
+Host cache off,2: four at once,0,28,3167,209.527,1.5325325000012526
+Host cache off,2: four at once,1,3195,0,476.937,1.551106400002027
+Host cache off,2: four at once,2,3194,0,827.852,1.5804504999978235
+Host cache off,2: four at once,3,3195,0,536.792,1.5916747000010218
+Host cache off,3: four more at once,1,28,3167,21.926,0.34969730000011623
+Host cache off,3: four more at once,2,28,3167,22.305,0.3495299999922281
+Host cache off,3: four more at once,3,28,3167,33.832,0.3653224000008777
+Host cache off,3: four more at once,0,28,3166,32.768,0.36463180001010187
+Host cache on,1: one user,0,3195,0,348.427,0.5149805999972159
+Host cache on,2: four at once,0,28,3167,17.277,1.4664723000023514
+Host cache on,2: four at once,3,3195,0,517.459,1.554976400002488
+Host cache on,2: four at once,1,3194,0,457.872,1.5040916000143625
+Host cache on,2: four at once,2,3195,0,772.769,1.5351840000075754
+Host cache on,3: four more at once,3,29,3166,46.309,1.034835500002373
+Host cache on,3: four more at once,0,28,3167,45.687,1.0320553000055952
+Host cache on,3: four more at once,2,28,3167,46.054,1.0318445000011707
+Host cache on,3: four more at once,1,27,3167,45.863,1.0306380000110948
