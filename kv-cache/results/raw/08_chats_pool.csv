@@ -1,0 +1,49 @@
+chat,asked,got,start,first,end,error,setup
+0,964,404,70470.8616527,70470.9220094,70488.8810141,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+1,494,405,70470.8619703,70470.8771608,70488.8797303,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+2,876,404,70470.8622963,70470.9256265,70488.8816195,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+3,1011,404,70470.862572,70470.9242214,70488.8812723,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+4,530,404,70470.8629592,70470.9156919,70488.8797748,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+5,141,142,70470.8633144,70470.9165232,70475.9336948,,Pool
+6,365,366,70470.8637302,70470.9227767,70486.9026142,,Pool
+7,1088,404,70470.8644029,70470.9249178,70488.8814663,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+8,623,404,70470.8648498,70470.9235334,70488.8811637,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+9,597,403,70470.8653008,70471.0126132,70488.8835182,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+10,514,404,70470.8657587,70470.9188969,70488.8802062,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+11,1040,404,70470.8662166,70470.9172343,70488.8799078,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+12,902,404,70470.8668158,70470.9181244,70488.8800677,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+13,949,404,70470.8678953,70470.9197215,70488.8807403,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+14,410,403,70470.8681519,70471.0119666,70488.8834433,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+15,1091,403,70470.8685299,70471.0141843,70488.8836566,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+16,588,403,70470.8690418,70471.0165485,70488.8837713,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+17,466,402,70470.8694674,70471.0230348,70488.8843468,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+18,697,402,70470.8700767,70471.0221909,70488.8842502,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+19,1013,404,70470.87051,70470.9205449,70488.8806679,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+20,1029,404,70470.8712221,70470.9212149,70488.8809029,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+21,323,324,70470.8714422,70471.0133871,70484.873286,,Pool
+22,616,404,70470.8727158,70470.9264081,70488.8820107,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+23,242,243,70470.8732378,70471.0149937,70480.7287291,,Pool
+24,388,389,70470.8735195,70471.0189967,70488.0805659,,Pool
+25,243,244,70470.8737737,70471.0158304,70480.7839554,,Pool
+26,873,402,70470.8740768,70471.0199437,70488.8840103,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+27,197,198,70470.8745456,70471.0181616,70478.5768094,,Pool
+28,733,403,70470.8749098,70471.0029899,70488.8823576,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+29,918,404,70470.8752816,70470.9271518,70488.8821116,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+30,356,357,70470.8756245,70470.9279338,70486.4599885,,Pool
+31,1031,403,70470.8762373,70471.0021759,70488.8821473,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+32,645,403,70470.876546,70471.0035604,70488.8824238,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+33,822,403,70470.8768524,70471.0049995,70488.8825027,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+34,929,403,70470.8776336,70471.004311,70488.8823948,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+35,716,403,70470.8794426,70471.0056148,70488.8826094,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+36,1023,403,70470.8797109,70471.0062614,70488.88273,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+37,250,251,70470.8800672,70471.0068831,70481.1610336,,Pool
+38,417,403,70470.8805223,70471.0076855,70488.8828206,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+39,201,202,70470.8809272,70471.0083093,70478.7621911,,Pool
+40,847,402,70470.8812802,70471.0214339,70488.8842244,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+41,175,176,70470.8815057,70471.0090068,70477.516955,,Pool
+42,1020,403,70470.8819932,70471.0174374,70488.8838799,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+43,970,403,70470.8824428,70471.0097692,70488.8829812,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+44,800,403,70470.8827729,70471.0104349,70488.8832144,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+45,438,403,70470.8830712,70471.0111774,70488.8832484,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+46,583,402,70470.8835278,70471.0206834,70488.8841127,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
+47,673,402,70470.884028,70471.0237691,70488.8844822,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}",Pool
